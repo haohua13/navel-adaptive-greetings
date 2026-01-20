@@ -1,5 +1,3 @@
-# navel-adaptive-greetings
-
 Official implementation of the paper:  
 **Learning Robotic Greeting Behaviors: A Study of Environmental Context in Hotel Hospitality**
 
@@ -38,6 +36,8 @@ The system was deployed for five consecutive weekdays in two distinct environmen
 * Hotel #2 (Sport-Themed): Boutique, athletic identity, and more reserved guest culture.
 
 This study explores how these distinct social spaces require different greeting policies and investigate computational methodologies and privacy-preserving interaction data to uncover different social contexts and user profiles.
+
+![Action_time_plot](https://github.com/user-attachments/assets/d88d7f67-021b-4104-b83b-c1d9d1136400)
 
 ### Citation
 If you use this code or data in your research, please cite our paper:
