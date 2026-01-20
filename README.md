@@ -7,12 +7,8 @@ Authors: Haohua Dong, Filipa Correia, Joana Campos
 
 Preprint: 
 
-This repository contains the implementation and analysis for an autonomous social robot concierge deployed in real-world hotel environments. The system uses a Multi-Armed Bandit (MAB) learning algorithm to adapt its greeting behaviors.
+This repository contains the implementation and analysis for an autonomous social robot concierge Navel deployed in real-world hotel environments. The system uses a Multi-Armed Bandit (MAB) learning algorithm to adapt its greeting behaviors.
 
-
-
-## Overview
-Robotic greetings must be context-sensitive; what is welcoming in a vibrant lounge may be intrusive in a quiet business lobby. This project deploys the **Navel** robot platform to investigate how environmental
 ### Key Features
 * **Adaptive Greetings:** Implements six multi-modal greeting strategies (gaze, wave, approach, speak) based on Kendon’s framework.
 * **Reinforcement Learning:** Utilizes a sliding-window **Upper Confidence Bound (UCB)** algorithm to handle non-stationary social environments.
