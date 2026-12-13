@@ -43,7 +43,7 @@ The two lobbies belong to the same hotel group and differ in branding and in the
 │   ├── facial_recognition.py                  # camera pipeline (smile and gaze detection)
 │   ├── greeting.py                            # main loop: greeting and conversation
 │   └── mab_greeting_UCB.py                    # sliding-window UCB
-├── Supplementary/                             # pseudocode, LLM prompts, field-note quotes, videos, slides
+├── documents/                             # pseudocode, LLM prompts, field-note quotes, videos, slides
 ├── requirements.txt
 ├── CITATION.cff
 └── README.md
@@ -134,7 +134,7 @@ The robot processed images on board and stored no images, video or audio. The pu
 
 ## Supplementary material
 
-`Supplementary/` contains the pseudocode of the greeting and learning loop, the LLM concierge prompts used at each hotel, the field-note quotes by day, hotel, actor and theme, videos and slides. See `Supplementary/README.md`.
+`Supplementary/` contains the pseudocode of the greeting and learning loop, the LLM concierge prompts used at each hotel, the field-note quotes by day, hotel, actor and theme, videos and slides. See `documents/README.md`.
 
 ## Citation
 
@@ -154,7 +154,10 @@ The robot processed images on board and stored no images, video or audio. The pu
 
 ## License
 
-<!-- TODO: choose with your co-authors and institution, e.g. MIT for the code and CC BY 4.0 for the data, and add a LICENSE file. -->
+- Code (`src/`, `analysis/notebooks/`): [MIT](LICENSE)
+- Data, figures and supplementary material (`analysis/data/`, `analysis/figures/`, `documents/`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+If you use the data, please cite the paper (see Citation).
 
 ## Acknowledgments
 

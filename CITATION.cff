@@ -36,3 +36,6 @@ preferred-citation:
     date-start: "2027-03-08"
     date-end: "2027-03-12"
   doi: "10.1145/3833868.3874415"
+  license:
+  - MIT
+  - CC-BY-4.0
