@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below."
+title: "Learning to Read the Room: code and data"
+type: software
+repository-code: "https://github.com/haohua13/navel-adaptive-greetings"
+authors:
+  - family-names: Dong
+    given-names: Haohua
+  - family-names: Correia
+    given-names: Filipa
+  - family-names: Prada
+    given-names: Rui
+  - family-names: Campos
+    given-names: Joana
+preferred-citation:
+  type: conference-paper
+  title: "Learning to Read the Room: Field Trial of an Autonomous Concierge Robot in Hotel Lobbies"
+  authors:
+    - family-names: Dong
+      given-names: Haohua
+    - family-names: Correia
+      given-names: Filipa
+    - family-names: Prada
+      given-names: Rui
+    - family-names: Campos
+      given-names: Joana
+  collection-title: "Proceedings of the 2027 ACM/IEEE International Conference on Human-Robot Interaction (HRI '27)"
+  publisher:
+    name: ACM
+  year: 2027
+  conference:
+    name: "HRI '27"
+    city: Santa Clara
+    region: CA
+    country: US
+    date-start: "2027-03-08"
+    date-end: "2027-03-12"
+  doi: "10.1145/3833868.3874415"

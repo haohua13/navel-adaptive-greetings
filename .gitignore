@@ -1,0 +1,14 @@
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Operating systems
+.DS_Store
+Thumbs.db
+
+# Raw logs that must stay private (conversation transcripts, tracker IDs)
+analysis/data/private/
