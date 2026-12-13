@@ -137,7 +137,7 @@ The robot processed images on board and stored no images, video or audio. The pu
 `Supplementary/` contains the pseudocode of the greeting and learning loop, the LLM concierge prompts used at each hotel, the field-note quotes by day, hotel, actor and theme, videos and slides. See `documents/README.md`.
 
 ## Citation
-
+If you find this work useful, please cite our paper:
 ```bibtex
 @inproceedings{dong2027learning,
   author    = {Dong, Haohua and Correia, Filipa and Prada, Rui and Campos, Joana},
