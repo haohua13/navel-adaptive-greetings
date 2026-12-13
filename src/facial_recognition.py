@@ -53,8 +53,8 @@ class MedianFilter:
 
 class FacialRecognizer():
     def __init__(self, file, window_size = 5):
-        # self.client = OpenAI(api_key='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', \
-        #                      organization='org-3hcWUFkDOTbep1qfcCf9C9B0')
+        # self.client = OpenAI(api_key='', \
+        #                      organization='')
         
         self.emotion_prompt = "Given the conversation history, analyze the text for underlying emotions and output a \
             dictionary representing the distribution of emotions. The last sentence of the conversation history is the most important.\

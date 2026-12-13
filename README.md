@@ -48,43 +48,6 @@ The two lobbies belong to the same hotel group and differ in branding and in the
 ├── CITATION.cff
 └── README.md
 ```
-
-## Notebooks
-
-| Notebook | Contents | Figures |
-| --- | --- | --- |
-| `plots-paper.ipynb` | Summary of the data and the paper’s Figs. 5–8 | `analysis/figures/paper/` |
-| `plots-global.ipynb` | Both hotels: success rate and cues over time, accumulated cues, selections, success rate and Q-value of each action over time, cue composition per action, actions per cue, how often the best-rated action was chosen | `analysis/figures/global/` |
-| `plots-hotel-1.ipynb` | Hotel #1: success rate over time, greeting chosen in each episode, selections and success rate per action, cues per action and per successful greeting, actions per cue, success rate and Q-value of each action over time, exploitation and cumulative successes | `analysis/figures/hotel-1/` |
-| `plots-hotel-2.ipynb` | The same figures for Hotel #2 | `analysis/figures/hotel-2/` |
-| `conversation-metrics.ipynb` | Conversations, successful conversations, words, turns and speaking time by hotel and by route (greeting or bypass) | `analysis/figures/conversations/` |
-
-Only `plots-paper.ipynb` draws figures that appear in the paper; the others come from the original exploratory analysis. Each notebook is self-contained: run it from `analysis/notebooks/`, and it reads `analysis/data/` and writes to `analysis/figures/`.
-
-### Running them
-
-```bash
-pip install -r requirements.txt
-cd analysis/notebooks
-jupyter nbconvert --to notebook --execute --inplace *.ipynb
-```
-
-Or open a notebook and run all cells. Tested with Python 3.13, numpy 2.5, pandas 3.0 and matplotlib 3.11.
-
-### Paper figures
-
-| Paper | File in `analysis/figures/paper/` |
-| --- | --- |
-| Fig. 5a | `max_q_value_full_timeline.pdf` |
-| Fig. 5b | `max_q_value_segment.pdf` |
-| Fig. 6 | `success_rate_per_action_segment_335_to_924_camera_ready.pdf` |
-| Fig. 7a | `action_counts_global.pdf` |
-| Fig. 7b | `action_success_rates.pdf` |
-| Fig. 8a | `reward_distribution_global.pdf` |
-| Fig. 8b | `normalized_reward_distribution_global.pdf` |
-
-`REPRODUCE_SUBMITTED`, in the first cell of `plots-paper.ipynb`, sets the day boundaries in Figs. 5–6: detected from the timestamps (`False`) or set by hand as in the original scripts (`True`).
-
 ## Data
 
 ### Greeting episodes: `analysis/data/MAB_data_sliding_UCB*.csv`
@@ -132,9 +95,9 @@ How `conversation-metrics.ipynb` counts conversations:
 
 The robot processed images on board and stored no images, video or audio. The public files contain interaction metrics only. The per-detection tracker ID logged by the robot and the conversation transcripts are not released; word counts were computed from the redacted transcripts before the text was removed.
 
-## Supplementary material
+## Supplementary Material
 
-`Supplementary/` contains the pseudocode of the greeting and learning loop, the LLM concierge prompts used at each hotel, the field-note quotes by day, hotel, actor and theme, videos and slides. See `documents/README.md`.
+`documents/supplementary` contains the pseudocode of the greeting and learning loop, the LLM concierge prompts used at each hotel, the field-note quotes by day, hotel, actor and theme, videos and slides. See `documents/README.md`.
 
 ## Citation
 If you find this work useful, please cite our paper:
@@ -156,8 +119,6 @@ If you find this work useful, please cite our paper:
 
 - Code (`src/`, `analysis/notebooks/`): [MIT](LICENSE)
 - Data, figures and supplementary material (`analysis/data/`, `analysis/figures/`, `documents/`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-
-If you use the data, please cite the paper (see Citation).
 
 ## Acknowledgments
 
