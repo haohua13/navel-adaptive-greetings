@@ -157,8 +157,7 @@ The robot processed images on board and stored no images, video or audio. The pu
 - Code (`src/`, `analysis/notebooks/`): [MIT](LICENSE)
 - Data, figures and supplementary material (`analysis/data/`, `analysis/figures/`, `documents/`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-If you use the data, please cite the paper (see Citation).
-
 ## Acknowledgments
 
-This research was supported by a grant from the Center for Responsible AI project (Ref. C628696807-00454142, IAPMEI/PRR). We thank the Pestana hotel group for hosting the field trial.
+This research was supported by national funds through Fundação para a Ciência e a Tecnologia under projects UID/50021/2025 and UID/PRR/50021/2025 and by the Center for Responsible AI project (Ref.
+C628696807-00454142, IAPMEI/PRR). The study was conducted in cooperation with the Hotel Pestana group. The authors would like to thank them for providing the hotels for the field test.
