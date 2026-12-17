@@ -83,10 +83,7 @@ Or open a notebook and run all cells. Tested with Python 3.13, numpy 2.5, pandas
 | Fig. 8a | `reward_distribution_global.pdf` |
 | Fig. 8b | `normalized_reward_distribution_global.pdf` |
 
-`REPRODUCE_SUBMITTED`, in the first cell of `plots-paper.ipynb`, sets the day boundaries in Figs. 5–6: detected from the timestamps (`False`) or set by hand as in the original scripts (`True`).
-
 ## Data
-
 ### Greeting episodes: `analysis/data/MAB_data_sliding_UCB*.csv`
 
 One row per greeting episode, in time order. The global file is the Hotel #1 file followed by the Hotel #2 file (1,450 rows).
@@ -127,15 +124,7 @@ How `conversation-metrics.ipynb` counts conversations:
 - A greeting conversation is all turns with the same `episode`.
 - Bypass turns have no episode number, so consecutive bypass turns belong to one conversation unless more than 120 seconds (`BYPASS_GAP_S`) separate them.
 - A conversation is successful when the guest spoke at least once.
-
-### Privacy
-
-The robot processed images on board and stored no images, video or audio. The public files contain interaction metrics and observations only; word counts were computed from the redacted transcripts before the text was removed.
-
-## Supplementary material
-
-`Supplementary/` contains the pseudocode of the greeting and learning loop, the LLM concierge prompts used at each hotel, the field-note quotes by day, hotel, actor and theme, videos and slides. See `documents/README.md`.
-
+- 
 ## Citation
 
 ```bibtex
