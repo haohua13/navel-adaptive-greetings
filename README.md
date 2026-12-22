@@ -136,8 +136,12 @@ How `conversation-metrics.ipynb` counts conversations:
 
 ## Acknowledgments
 
-This research was supported by national funds through Fundação para a Ciência e a Tecnologia under projects UID/50021/2025 and UID/PRR/50021/2025 and by the Center for Responsible AI project (Ref.
-C628696807-00454142, IAPMEI/PRR). The study was conducted in cooperation with the Hotel Pestana group. The authors would like to thank them for providing the hotels for the field test.
+This research was supported by FCT through UID/50021/2025, 
+UID/PRR/50021/2025, UID/50009/2025, 2022.00816.CEECIND/CP1713/CT0013, 
+10.54499/LA/P/0083/2020 and the CRAI project (Ref. C628696807
+00454142, IAPMEI/PRR). We sincerely thank the Pestana Hotel 
+Group in Lisbon, Portugal for making this study possible. 
+
 
 ## Contact
 
