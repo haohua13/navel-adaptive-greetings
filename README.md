@@ -71,18 +71,6 @@ jupyter nbconvert --to notebook --execute --inplace *.ipynb
 
 Or open a notebook and run all cells. Tested with Python 3.13, numpy 2.5, pandas 3.0 and matplotlib 3.11.
 
-### Paper figures
-
-| Paper | File in `analysis/figures/paper/` |
-| --- | --- |
-| Fig. 5a | `max_q_value_full_timeline.pdf` |
-| Fig. 5b | `max_q_value_segment.pdf` |
-| Fig. 6 | `success_rate_per_action_segment_335_to_924_camera_ready.pdf` |
-| Fig. 7a | `action_counts_global.pdf` |
-| Fig. 7b | `action_success_rates.pdf` |
-| Fig. 8a | `reward_distribution_global.pdf` |
-| Fig. 8b | `normalized_reward_distribution_global.pdf` |
-
 ## Data
 ### Greeting episodes: `analysis/data/MAB_data_sliding_UCB*.csv`
 
@@ -150,3 +138,7 @@ How `conversation-metrics.ipynb` counts conversations:
 
 This research was supported by national funds through Fundação para a Ciência e a Tecnologia under projects UID/50021/2025 and UID/PRR/50021/2025 and by the Center for Responsible AI project (Ref.
 C628696807-00454142, IAPMEI/PRR). The study was conducted in cooperation with the Hotel Pestana group. The authors would like to thank them for providing the hotels for the field test.
+
+## Contact
+
+For any doubts or questions, send an email to haohua@tecnico.ulisboa.pt. 
