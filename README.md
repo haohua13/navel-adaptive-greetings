@@ -14,7 +14,7 @@ Paper: https://doi.org/10.1145/3833868.3874415
 
 Navel, an autonomous concierge robot, greeted passers-by in two hotel lobbies during a 10-day field trial. A sliding-window Upper Confidence Bound (UCB) bandit learned online *how* to greet, choosing among six multimodal greetings derived from Kendon’s greeting phases (gaze, smile, wave, approach, speech). Its reward came from privacy-preserving social cues: mutual gaze, smile, speech and proxemics. A social-cue-triggered bypass skipped the greeting when a person was already engaging, and an LLM answered questions about the hotel and the city. No RL algorithm reset was performed between the two hotels. The dataset contains 1,447 learning episodes, separated by hotel environment. 
 
-The two lobbies belong to the same hotel group and differ in branding and in the atmosphere staff described: Hotel #1 is a culturally themed hotel, Hotel #2 a sports-branded boutique hotel. 
+The two lobbies belong to the same hotel group and differ in branding and in the atmosphere staff described: Hotel #1 is a culturally themed hotel, Hotel #2 a sports-branded boutique hotel. Ambient social tone was not measured independently (see the paper’s Limitations).
 
 ## Repository structure
 
@@ -48,8 +48,44 @@ The two lobbies belong to the same hotel group and differ in branding and in the
 ├── CITATION.cff
 └── README.md
 ```
-## Data
 
+## Notebooks
+
+| Notebook | Contents | Figures |
+| --- | --- | --- |
+| `plots-paper.ipynb` | Summary of the data and the paper’s Figs. 5–8 | `analysis/figures/paper/` |
+| `plots-global.ipynb` | Both hotels: success rate and cues over time, accumulated cues, selections, success rate and Q-value of each action over time, cue composition per action, actions per cue, how often the best-rated action was chosen | `analysis/figures/global/` |
+| `plots-hotel-1.ipynb` | Hotel #1: success rate over time, greeting chosen in each episode, selections and success rate per action, cues per action and per successful greeting, actions per cue, success rate and Q-value of each action over time, exploitation and cumulative successes | `analysis/figures/hotel-1/` |
+| `plots-hotel-2.ipynb` | The same figures for Hotel #2 | `analysis/figures/hotel-2/` |
+| `conversation-metrics.ipynb` | Conversations, successful conversations, words, turns and speaking time by hotel and by route (greeting or bypass) | `analysis/figures/conversations/` |
+
+Only `plots-paper.ipynb` draws figures that appear in the paper; the others come from the original exploratory analysis. Each notebook is self-contained: run it from `analysis/notebooks/`, and it reads `analysis/data/` and writes to `analysis/figures/`.
+
+### Running them
+
+```bash
+pip install -r requirements.txt
+cd analysis/notebooks
+jupyter nbconvert --to notebook --execute --inplace *.ipynb
+```
+
+Or open a notebook and run all cells. Tested with Python 3.13, numpy 2.5, pandas 3.0 and matplotlib 3.11.
+
+### Paper figures
+
+| Paper | File in `analysis/figures/paper/` |
+| --- | --- |
+| Fig. 5a | `max_q_value_full_timeline.pdf` |
+| Fig. 5b | `max_q_value_segment.pdf` |
+| Fig. 6 | `success_rate_per_action_segment_335_to_924_camera_ready.pdf` |
+| Fig. 7a | `action_counts_global.pdf` |
+| Fig. 7b | `action_success_rates.pdf` |
+| Fig. 8a | `reward_distribution_global.pdf` |
+| Fig. 8b | `normalized_reward_distribution_global.pdf` |
+
+`REPRODUCE_SUBMITTED`, in the first cell of `plots-paper.ipynb`, sets the day boundaries in Figs. 5–6: detected from the timestamps (`False`) or set by hand as in the original scripts (`True`).
+
+## Data
 ### Greeting episodes: `analysis/data/MAB_data_sliding_UCB*.csv`
 
 One row per greeting episode, in time order. The global file is the Hotel #1 file followed by the Hotel #2 file (1,450 rows).
@@ -95,9 +131,9 @@ How `conversation-metrics.ipynb` counts conversations:
 
 The robot processed images on board and stored no images, video or audio. The public files contain interaction metrics only. The per-detection tracker ID logged by the robot and the conversation transcripts are not released; word counts were computed from the redacted transcripts before the text was removed.
 
-## Supplementary Material
+## Supplementary material
 
-`documents/supplementary` contains the pseudocode of the greeting and learning loop, the LLM concierge prompts used at each hotel, the field-note quotes by day, hotel, actor and theme, videos and slides. See `documents/README.md`.
+`Supplementary/` contains the pseudocode of the greeting and learning loop, the LLM concierge prompts used at each hotel, the field-note quotes by day, hotel, actor and theme, videos and slides. See `documents/README.md`.
 
 ## Citation
 If you find this work useful, please cite our paper:
@@ -122,4 +158,13 @@ If you find this work useful, please cite our paper:
 
 ## Acknowledgments
 
-This research was supported by a grant from the Center for Responsible AI project (Ref. C628696807-00454142, IAPMEI/PRR). We thank the Pestana hotel group for hosting the field trial.
+This research was supported by FCT through UID/50021/2025, 
+UID/PRR/50021/2025, UID/50009/2025, 2022.00816.CEECIND/CP1713/CT0013, 
+10.54499/LA/P/0083/2020 and the CRAI project (Ref. C628696807
+00454142, IAPMEI/PRR). We sincerely thank the Pestana Hotel 
+Group in Lisbon, Portugal for making this study possible. 
+
+
+## Contact
+
+For any doubts or questions, send an email to haohua@tecnico.ulisboa.pt. 
