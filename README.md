@@ -129,7 +129,7 @@ How `conversation-metrics.ipynb` counts conversations:
 
 ### Privacy
 
-The robot processed images on board and stored no images, video or audio. The public files contain interaction metrics only. The per-detection tracker ID logged by the robot and the conversation transcripts are not released; word counts were computed from the redacted transcripts before the text was removed. If you are interested in the speech transcriptions dataset from the deployment, please send an email to haohua@tecnico.ulisboa.pt. 
+The robot processed images on board and stored no images, video or audio. The public files contain interaction metrics only. The conversation transcripts are not released; word counts were computed from the redacted transcripts before the text was removed. If you are interested in the dialogue transcriptions dataset from the deployment, please send an email to haohua@tecnico.ulisboa.pt. 
 
 ## Supplementary material
 
