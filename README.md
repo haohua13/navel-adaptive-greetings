@@ -12,9 +12,9 @@ Paper: https://doi.org/10.1145/3833868.3874415
 
 ## Overview
 
-Navel, an autonomous concierge robot, greeted passers-by in two hotel lobbies during a 10-day field trial. A sliding-window Upper Confidence Bound (UCB) bandit learned online *how* to greet, choosing among six multimodal greetings derived from Kendon’s greeting phases (gaze, smile, wave, approach, speech). Its reward came from privacy-preserving social cues: mutual gaze, smile, speech and proxemics. A social-cue-triggered bypass skipped the greeting when a person was already engaging, and an LLM answered questions about the hotel and the city.
+Navel, an autonomous concierge robot, greeted passers-by in two hotel lobbies during a 10-day field trial. A sliding-window Upper Confidence Bound (UCB) bandit learned online *how* to greet, choosing among six multimodal greetings derived from Kendon’s greeting phases (gaze, smile, wave, approach, speech). Its reward came from privacy-preserving social cues: mutual gaze, smile, speech and proxemics. A social-cue-triggered bypass skipped the greeting when a person was already engaging, and an LLM answered questions about the hotel and the city. No RL algorithm reset was performed between the two hotels. The dataset contains 1,447 learning episodes, separated by hotel environment. 
 
-The two lobbies belong to the same hotel group and differ in branding and in the atmosphere staff described: Hotel #1 is a culturally themed hotel, Hotel #2 a sports-branded boutique hotel. Ambient social tone was not measured independently (see the paper’s Limitations).
+The two lobbies belong to the same hotel group and differ in branding and in the atmosphere staff described: Hotel #1 is a culturally themed hotel, Hotel #2 a sports-branded boutique hotel. 
 
 ## Repository structure
 
